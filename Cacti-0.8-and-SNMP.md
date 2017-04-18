@@ -1,3 +1,4 @@
+![](https://www.techbrown.com/wp-content/uploads/2016/06/cacti.png)
 # What is Cacti?
 
 Cacti is an open source, network monitoring and graphic tool written in PHP and MySQL. it is designed as a front-end application that use RRDTool engine to store data and generate graphics, and collect periodically data through the usage of Simple Network Management Protocol.
@@ -41,7 +42,7 @@ Then edit an SNMP config file like the following.
     root@server:~# chkconfig snmpd on
 Restart snmpd service, and add it to startup service list.
 
-##Testing SNMP
+## Testing SNMP
 
 SNMP can be tested by running the snmpwalk command. If SNMP has been successfully configured, this command will generate a ton of output.
 
