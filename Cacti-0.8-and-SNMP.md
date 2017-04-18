@@ -13,6 +13,8 @@ there are several important reasons why cacti is the best option as monitoring t
 
 # What is SNMP?
 
+![](https://i-technet.sec.s-msft.com/dynimg/IC196338.gif)
+
 Simple Network Management Protocol (SNMP) is a popular protocol for network management. It is used for collecting information from, and configuring, network devices, such as servers, printers, hubs, switches, and routers on an Internet Protocol (IP) network. SNMP helps the network administrator to manage network performance, find and solve network problems, and plan for network growth. there are three versions of SNMP: SNMPv1, SNMPv2, SNMPv3.
 
 SNMPv1 is the original version of the protocol. More recent versions, SNMPv2c and SNMPv3, feature improvements in performance, flexibility and security.
